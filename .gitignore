@@ -1,0 +1,18 @@
+# صور المنتجات المرفوعة (بتتحفظ على السيرفر مش في الريبو)
+uploads/products/*
+!uploads/products/.gitkeep
+!uploads/products/.htaccess
+
+# إعدادات محلية
+config/local.php
+.env
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# أرشيفات
+*.zip

@@ -1,0 +1,4 @@
+# منع تنفيذ أي ملف PHP داخل مجلد الصور (حماية من رفع شل)
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
